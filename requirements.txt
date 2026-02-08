@@ -2,3 +2,12 @@ beautifulsoup4
 requests
 google-cloud-language
 google-cloud-vision
+google-cloud-aiplatform>=1.38.0
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-genai
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+httpx>=0.25.0
+pydantic>=2.0.0
